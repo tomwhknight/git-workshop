@@ -9,3 +9,4 @@ ed_clean <- ed_raw %>%
   filter(news2 >= 0, news2 <= 10) %>%     # NEWS2 can only be 0-20
   mutate(sex = factor(sex))
 
+tom <- do_something 
