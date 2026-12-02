@@ -8,6 +8,7 @@ ed_plot <- ed_clean %>%
 
 p <- ggplot(ed_plot, aes(x = news2, fill = flagged)) +
   geom_bar() +
+  scale_fill_brewer(palette = "Set6") +
   labs(
     title = "NEWS2 scores",
     x     = "NEWS2 score",
@@ -17,3 +18,4 @@ p <- ggplot(ed_plot, aes(x = news2, fill = flagged)) +
   theme_minimal()
 
 print(p)
+
