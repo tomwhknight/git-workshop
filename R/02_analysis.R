@@ -3,7 +3,7 @@ library(dplyr)
 source("R/01_clean.R")
 
 sepsis_flag <- ed_clean %>%
-  filter(news2 >= 5)
+  filter(news2 >= 8)
 
 n_flagged   <- nrow(sepsis_flag)
 pct_flagged <- round(100 * n_flagged / nrow(ed_clean), 1)
